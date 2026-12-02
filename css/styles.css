@@ -3,7 +3,8 @@
 .header {
     display: flex;
     flex-direction: column;
-    padding: var(--space-xl) var(--space-lg)
+    padding: var(--space-xl) var(--space-lg);
+    position: relative;
 }
 
 .desktop {
@@ -30,6 +31,7 @@
     position: absolute;
     inset: 0;
     opacity: 0;
+    cursor: pointer;
 }
 
 .nav-btn-label:has(.nav-btn:checked) {
@@ -72,6 +74,53 @@
     text-decoration: none;
     color: var(--Blue-950);
     font-weight: var(--fw-bold);
+}
+
+/* Hero */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    padding-block-start: var(--space-xl);
+    text-align: center;
+    align-items: center;
+}
+
+.bg-pattern {
+    position: absolute;
+    z-index: -1;
+    top: -15%;
+    right: -20%;
+}
+
+.hero-text-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: var(--fs-xl);
+    color: var(--Blue-950);
+}
+
+.text {
+    color: var(--Gray-950);
+    opacity: 0.4;
+}
+
+.hero .text {
+    width: clamp(300px, 300px + 5vw, 450px);
+    margin-block-end: var(--space-lg);
+}
+
+.cta-button {
+    color: var(--White);
+    background-color: var(--Orange-400);
+    padding: var(--space-md) var(--space-xl);
+    border-radius: var(--radius-half);
+    box-shadow: 0 3px 10px var(--Orange-400)
 }
 
 /* Main */
