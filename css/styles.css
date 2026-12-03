@@ -3,7 +3,7 @@
 .header {
     display: flex;
     flex-direction: column;
-    padding: var(--space-xl) var(--space-lg);
+    padding: var(--space-xl) var(--space-lg) var(--space-xxl);
     position: relative;
 }
 
@@ -25,6 +25,7 @@
     height: 25px;
     position: relative;
     transform: scaleX(1.2);
+    z-index: 10;
 }
 
 .nav-btn {
@@ -32,6 +33,7 @@
     inset: 0;
     opacity: 0;
     cursor: pointer;
+    z-index: 10;
 }
 
 .nav-btn-label:has(.nav-btn:checked) {
@@ -60,7 +62,7 @@
 
 .top-bar:has(.nav-btn:checked) .navigation {
     opacity: 1;
-    z-index: 1;
+    z-index: 3;
     transform: translateX(-50%) translateY(0);
 }
 
@@ -74,6 +76,19 @@
     text-decoration: none;
     color: var(--Blue-950);
     font-weight: var(--fw-bold);
+}
+
+.bg-gradient {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, var(--Gray-950));
+    z-index: 1;
+    opacity: 0.5;
+}
+
+.header:has(.nav-btn:checked) .bg-gradient {
+    display: block;
 }
 
 /* Hero */
