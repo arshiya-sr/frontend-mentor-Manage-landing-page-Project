@@ -54,7 +54,6 @@
     justify-content: center;
     text-align: center;
     transform: translateX(-50%) translateY(-80px);
-    box-shadow: 0 0 5px var(--Shadow);
     transition: all 0.2s ease-in;
     border-radius: var(--radius-md);
     width: 80%;
