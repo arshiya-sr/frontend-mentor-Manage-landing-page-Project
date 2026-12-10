@@ -82,13 +82,14 @@
     position: absolute;
     inset: 0;
     background: linear-gradient(transparent, var(--Gray-950));
-    z-index: 1;
+    z-index: -1;
     opacity: 0;
     transition: all 0.2s ease-in;
 }
 
 .header:has(.nav-btn:checked) .bg-gradient {
     opacity: 0.5;
+    z-index: 1;
 }
 
 /* Hero */
@@ -136,7 +137,8 @@
     background-color: var(--Orange-400);
     padding: var(--space-md) var(--space-xl);
     border-radius: var(--radius-half);
-    box-shadow: 0 3px 10px var(--Orange-400)
+    box-shadow: 0 3px 10px var(--Orange-400);
+    max-width: 190px;
 }
 
 /* Main */
@@ -157,7 +159,7 @@
     padding: 0 0 var(--space-xl) var(--space-md);
 }
 
-.main-top-title {
+.section-title {
     font-size: var(--fs-lg2);
     color: var(--Blue-950);
     margin-bottom: var(--space-md);
@@ -196,6 +198,77 @@
     padding: var(--space-sm) var(--space-lg);
     border-radius: var(--radius-half);
     color: var(--White);
+}
+
+/* Main-Comments */
+
+.main-comments {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-lg) 0 var(--space-xl);
+    text-align: center;
+    align-items: center;
+}
+
+.comment-switch {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: var(--space-lg);
+    padding-block-end: var(--space-xl);
+}
+
+.comment-btn {
+    appearance: none;
+    border: 1px solid var(--Orange-400);
+    width: 15px;
+    aspect-ratio: 1/1;
+    border-radius: var(--radius-circle);
+    transition: all 0.1s ease-in;
+}
+
+.comment-btn:hover,
+.comment-btn:focus {
+    background-color: var(--Orange-50);
+}
+
+.comment-btn:checked {
+    background-color: var(--Orange-400);
+}
+
+.comment {
+    display: none;
+    flex-direction: column;
+    gap: var(--space-lg);
+    align-items: center;
+    padding: var(--space-lg) 0;
+}
+
+.commentor-image {
+    width: 80px;
+}
+
+.commentor-name {
+    color: var(--Blue-950)
+}
+
+.comment .text {
+    max-width: 330px;
+}
+
+.comment-switch:has(.c1-btn:checked) .c1 {
+    display: flex;
+}
+
+.comment-switch:has(.c2-btn:checked) .c2 {
+    display: flex;
+}
+
+.comment-switch:has(.c3-btn:checked) .c3 {
+    display: flex;
+}
+
+.comment-switch:has(.c4-btn:checked) .c4 {
+    display: flex;
 }
 
 
