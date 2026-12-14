@@ -251,10 +251,23 @@
 
 .commentor-image {
     width: 80px;
+    transition: all 0.2s ease-in;
+    border-radius: var(--radius-circle);
+}
+
+.commentor-image:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px var(--Shadow);
 }
 
 .commentor-name {
-    color: var(--Blue-950)
+    color: var(--Blue-950);
+    transition: all 0.2s ease-in;
+}
+
+.commentor-name:hover {
+    transform: scale(1.05) translateY(-10px);
+    text-shadow: 0 5px 5px var(--Shadow);
 }
 
 .comment .text {
