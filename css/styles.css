@@ -501,4 +501,41 @@
         max-width: 580px;
     }
 
+    /* Desktop main */
+
+    .main-top {
+        flex-direction: row;
+        padding: var(--space-lg) 10rem 0;
+    }
+
+    .left {
+        text-align: left;
+        flex: 1;
+    }
+
+    .section-title {
+        font-size: var(--fs-xl);
+    }
+
+    .left .section-title {
+        max-width: 550px;
+        text-wrap: unset;
+    }
+
+    .left .text {
+        max-width: 360px;
+    }
+
+    .right {
+        flex: 1;
+    }
+
+    .feature-top {
+        background-color: transparent;
+    }
+
+    .feature .text {
+        margin-inline-start: calc(85px + var(--space-md));
+        max-width: 440px;
+    }
 }
