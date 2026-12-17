@@ -106,6 +106,9 @@
 .bg-pattern {
     position: absolute;
     z-index: -1;
+}
+
+.header .bg-pattern {
     top: -15%;
     right: -20%;
 }
@@ -155,6 +158,7 @@
     display: flex;
     flex-direction: column;
     padding: var(--space-xl) 0 0;
+    overflow: hidden;
 }
 
 /* Main-Top */
@@ -247,13 +251,21 @@
     flex-direction: column;
     gap: var(--space-lg);
     align-items: center;
-    padding: var(--space-lg) 0;
+    margin-block-start: var(--space-xl);
+    padding: var(--space-xl) 0;
+    min-width: 450px;
+    max-height: 250px;
+    background-color: var(--Gray-50);
+    border-radius: var(--radius-md);
+    position: relative;
 }
 
 .commentor-image {
     width: 80px;
     transition: all 0.2s ease-in;
     border-radius: var(--radius-circle);
+    position: absolute;
+    top: calc(0% - 40px);
 }
 
 .commentor-image:hover {
@@ -331,6 +343,7 @@
 /* Footer */
 
 .footer {
+    z-index: 2;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -474,6 +487,10 @@
         display: block;
     }
 
+    .mobile {
+        display: none;
+    }
+
     /* Header Hero */
 
     .hero {
@@ -505,7 +522,8 @@
 
     .main-top {
         flex-direction: row;
-        padding: var(--space-lg) 10rem 0;
+        padding: var(--space-lg) 10rem 10rem;
+        position: relative;
     }
 
     .left {
@@ -537,5 +555,74 @@
     .feature .text {
         margin-inline-start: calc(85px + var(--space-md));
         max-width: 440px;
+    }
+
+    .main-top .bg-pattern {
+        bottom: -60%;
+        left: -30%;
+        scale: 1.1;
+    }
+
+    /* Main comments */
+
+    .main-comments {
+        overflow: hidden;
+        align-items: stretch;
+    }
+
+    .radio-btns {
+        display: none;
+    }
+
+    .comments {
+        display: flex;
+        flex-direction: row;
+        gap: var(--space-lg);
+        overflow-x: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding-block-end: var(--space-lg);
+    }
+
+    .comments::-webkit-scrollbar {
+        display: none;
+    }
+
+    .comment {
+        display: flex;
+        min-width: 600px;
+        flex: 0 0 600px;
+    }
+
+    .main-comments .cta-button {
+        align-self: center;
+        z-index: 2;
+    }
+
+    /* Main Bottom */
+
+    .main-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: var(--space-3xl) 10rem;
+        text-align: left;
+    }
+
+    .main-bottom .section-title {
+        max-width: 700px;
+        z-index: 2;
+    }
+
+    .bg-pattern-bottom-full {
+        position: absolute;
+        left: 30%;
+        top: 0;
+        bottom: 0;
+        scale: 1.4;
+        z-index: 1;
+    }
+
+    .main-bottom .cta-button {
+        z-index: 2;
     }
 }
