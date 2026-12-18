@@ -387,6 +387,7 @@
 .footer-link {
     color: var(--White);
     text-decoration: none;
+    opacity: 0.7;
 }
 
 .login {
@@ -624,5 +625,46 @@
 
     .main-bottom .cta-button {
         z-index: 2;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: var(--space-lg) 0;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        grid-template-areas:
+            'logo links links login'
+            'icons links links cp';
+        padding: var(--space-xl) 10rem;
+        place-items: initial;
+    }
+
+    .footer-logo {
+        width: 200px;
+    }
+
+    .footer-nav-list {
+        column-gap: 14rem;
+        row-gap: 1.5rem;
+        max-width: fit-content;
+        margin-inline-start: var(--space-3xl);
+    }
+
+    .list-icons {
+        gap: var(--space-sm);
+        margin-block-start: var(--space-xl);
+    }
+
+    .footer-icon {
+        width: 30px;
+    }
+
+    .copy-right {
+        margin-block-start: var(--space-xl);
+        text-align: right;
     }
 }
