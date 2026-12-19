@@ -76,6 +76,14 @@
     text-decoration: none;
     color: var(--Blue-950);
     font-weight: var(--fw-bold);
+    transition: all 0.2s ease-in;
+    display: inline-block;
+}
+
+.header .link:hover,
+.header .link:focus {
+    transform: scale(1.05);
+    text-shadow: 5px 5px 5px var(--Shadow);
 }
 
 .bg-gradient {
@@ -129,6 +137,12 @@
     color: var(--Gray-950);
     opacity: 0.4;
     line-height: 1.7rem;
+    transition: all 0.2s ease-in;
+}
+
+.text:hover {
+    opacity: 0.7;
+    transform: scale(1.01);
 }
 
 .hero .text {
@@ -388,6 +402,14 @@
     color: var(--White);
     text-decoration: none;
     opacity: 0.7;
+    display: inline-block;
+    transition: all 0.2s ease-in;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+    opacity: 0.9;
+    transform: scale(1.05);
 }
 
 .login {
@@ -402,6 +424,12 @@
     padding: var(--space-sm) var(--space-lg);
     border-radius: var(--radius-half);
     color: var(--White);
+    transition: all 0.2s ease-in;
+}
+
+.login-label:hover,
+.login-label:focus {
+    transform: scale(1.1);
 }
 
 .login-input {
@@ -421,6 +449,12 @@
 .footer-icon {
     aspect-ratio: 1/1;
     width: 40px;
+    transition: all 0.2s ease-in;
+}
+
+.footer-icon:hover,
+.footer-icon:focus {
+    transform: scale(1.1);
 }
 
 .copy-right {
