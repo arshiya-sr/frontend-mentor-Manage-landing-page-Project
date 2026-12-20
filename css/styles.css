@@ -188,6 +188,11 @@
     font-size: var(--fs-lg2);
     color: var(--Blue-950);
     margin-bottom: var(--space-md);
+    transition: all 0.2s ease-in;
+}
+
+.section-title:hover {
+    transform: scale(1.05);
 }
 
 .side {
@@ -223,6 +228,11 @@
     padding: var(--space-sm) var(--space-lg);
     border-radius: var(--radius-half);
     color: var(--White);
+    transition: all 0.2s ease-in;
+}
+
+.number:hover {
+    transform: scale(1.05);
 }
 
 /* Main-Comments */
