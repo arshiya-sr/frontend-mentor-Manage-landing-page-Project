@@ -424,9 +424,6 @@
 
 .login {
     grid-area: login;
-    align-items: center;
-    display: flex;
-    gap: var(--space-sm);
 }
 
 .login-label {
@@ -711,4 +708,32 @@
         margin-block-start: var(--space-xl);
         text-align: right;
     }
+}
+
+/* Login styles */
+
+.login {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+}
+
+.error-message {
+    color: var(--Orange-400);
+    font-size: var(--fs-xs);
+    font-style: italic;
+    padding-inline-start: var(--space-lg);
+    min-height: 1.2em;
+}
+
+.login-input.input-error {
+    outline: 2px solid var(--Orange-400);
+    outline-offset: 1px;
 }

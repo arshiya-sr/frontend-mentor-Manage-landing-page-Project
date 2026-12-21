@@ -227,10 +227,14 @@
       </div>
 
       <div class="login">
-        <label>
-          <input type="text" class="login-input" placeholder="Updates in your inbox…">
-        </label>
-        <button type="submit" class="login-label">Go</button>
+        <form class="login" novalidate>
+          <div class="login-field">
+            <input type="email" class="login-input" placeholder="Updates in your inbox…" aria-label="Email address"
+              aria-describedby="email-error">
+            <span class="error-message" id="email-error" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="login-label">Go</button>
+        </form>
       </div>
 
       <p class="copy-right">Copyright 2020. All Rights Reserved</p>
@@ -243,6 +247,8 @@
           href="https://github.com/arshiya-sr">Arshiya_sr</a>.</p>
     </section>
   </footer>
+  <script src="./js/main.js" defer></script>
+
 </body>
 
 </html>
