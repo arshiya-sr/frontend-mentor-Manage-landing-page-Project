@@ -129,7 +129,7 @@
 }
 
 .hero-title {
-    font-size: var(--fs-xl);
+    font-size: var(--fs-lg3);
     color: var(--Blue-950);
 }
 
@@ -441,7 +441,7 @@
 }
 
 .login-input {
-    padding: var(--space-sm) var(--space-md);
+    padding: clamp(0.25rem, 0.25rem + 5%, var(--space-sm)) var(--space-md);
     border-radius: var(--radius-half);
 }
 
@@ -489,7 +489,7 @@
     /* Header Top-bar */
 
     .header {
-        padding: var(--space-lg) 10rem;
+        padding: var(--space-lg) var(--space-xxl);
     }
 
     .top-bar {
@@ -565,7 +565,7 @@
 
     .main-top {
         flex-direction: row;
-        padding: var(--space-lg) 10rem 10rem;
+        padding: var(--space-lg) var(--space-xxl) 10rem;
         position: relative;
     }
 
@@ -647,7 +647,7 @@
     .main-bottom {
         flex-direction: row;
         justify-content: space-between;
-        padding: var(--space-3xl) 10rem;
+        padding: var(--space-3xl) var(--space-xxl);
         text-align: left;
     }
 
@@ -681,7 +681,7 @@
         grid-template-areas:
             'logo links links login'
             'icons links links cp';
-        padding: var(--space-xl) 10rem;
+        padding: var(--space-xl) var(--space-xxl);
         place-items: initial;
     }
 
@@ -723,6 +723,18 @@
     gap: var(--space-sm);
 }
 
+@media screen and (min-width: 64rem) {
+    .login {
+        flex-direction: column;
+    }
+}
+
+@media screen and (min-width: 95rem) {
+    .login {
+        flex-direction: row;
+    }
+}
+
 .login-field {
     display: flex;
     flex-direction: column;
@@ -741,4 +753,24 @@
 .login-input.input-error {
     outline: 2px solid var(--Orange-400);
     outline-offset: 1px;
+}
+
+/* Padding Fix */
+/* 95rem = 1520px */
+@media screen and (min-width: 95rem) {
+    .header {
+        padding: var(--space-lg) 10rem;
+    }
+
+    .main-top {
+        padding: var(--space-lg) 10rem 10rem;
+    }
+
+    .main-bottom {
+        padding: var(--space-3xl) 10rem;
+    }
+
+    .footer-top {
+        padding: var(--space-xl) 10rem;
+    }
 }
