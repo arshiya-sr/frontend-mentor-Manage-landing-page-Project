@@ -33,10 +33,10 @@ Users should be able to:
 
 ### Screenshot
 
-preview desktop: ![Preview Desktop](./images/project-desktop-preview.png)
+preview desktop: ![Preview Desktop](./previews//project-desktop-preview.png)
 
-preview mobile: ![Preview Mobile](./images/project-mobile-preview.png)
-preview mobile open menu: ![Preview Mobile Open Menu](./images/project-mobile-preview-open-menu.png)
+preview mobile: ![Preview Mobile](./previews/project-mobile-preview.png)
+preview mobile open menu: ![Preview Mobile Open Menu](./previews/project-mobile-preview-open-menu.png)
 
 ### Links
 

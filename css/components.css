@@ -277,7 +277,7 @@
     align-items: center;
     margin-block-start: var(--space-xl);
     padding: var(--space-xl) 0;
-    min-width: 450px;
+    width: clamp(200px, 200px + 20vw, 600px);
     max-height: 250px;
     background-color: var(--Gray-50);
     border-radius: var(--radius-md);
