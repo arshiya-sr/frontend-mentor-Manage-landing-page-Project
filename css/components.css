@@ -18,6 +18,14 @@
     align-items: center;
 }
 
+.title-logo {
+    transition: all 0.2s ease-in;
+}
+
+.title-logo:hover {
+    transform: scale(1.1);
+}
+
 .nav-btn-label {
     background-image: url(../images/icon-hamburger.svg);
     background-repeat: no-repeat;
@@ -131,6 +139,11 @@
 .hero-title {
     font-size: var(--fs-lg3);
     color: var(--Blue-950);
+    transition: all 0.2s ease-in;
+}
+
+.hero-title:hover {
+    transform: scale(1.05);
 }
 
 .text {
